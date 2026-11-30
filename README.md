@@ -91,6 +91,16 @@ Probably Stolen/
 4. **版本耦合**：依赖 `MachineUpgrade` 的 `Attach`/`Resize`/`Apply` 内部签名。公司增强更新内部实现后，日志会提示“扩容核心补丁未装上”或“升级提示文案保持公司增强原文”，需要同步更新本补丁。
 5. **提示文案改写是尽力而为**：公司增强若改动提示措辞，改写会失效，但格子尺寸不受影响。
 
+## 许可证
+
+本项目（`CorpPresenceBiggerSlots` 的源码、`manifest.xml`、编译产物 `CorpPresenceBiggerSlots.dll` 与 `preview.png`）以 **[CC BY-NC 4.0（署名—非商业性使用 4.0 国际）](https://creativecommons.org/licenses/by-nc/4.0/)** 许可协议发布。
+
+- **署名**：转载、修改、再分发时请保留作者 `GitWhimPunch` 的署名及本项目链接。
+- **非商业性使用**：不得用于商业目的，包括付费整合包、付费下载、带广告的转载站、付费委托定制等。
+- **完整条款**：见仓库根目录 [LICENSE](LICENSE)，打包目录内为 `LICENSE.txt`。
+
+Copyright (c) 2026 GitWhimPunch
+
 ---
 
 # CorpPresence: Production Slot Expansion (corp_presence_bigger_slots)
@@ -185,3 +195,13 @@ Enable CorpPresence first, then this mod (the manifest lists `CorpPresence` as a
 3. **Machines already placed**: they adopt the new values on the next load (or when that machine is upgraded).
 4. **Version coupling**: relies on the internal signatures of `MachineUpgrade.Attach`, `Resize` and `Apply`. If CorpPresence changes them, the log reports “扩容核心补丁未装上” or that the upgrade message stayed vanilla, and this mod needs an update.
 5. **Message rewriting is best-effort**: if CorpPresence rewords its upgrade message, the rewrite stops working, but slot sizes are unaffected.
+
+## License
+
+This project — the `CorpPresenceBiggerSlots` source code, `manifest.xml`, the compiled `CorpPresenceBiggerSlots.dll` and `preview.png` — is licensed under **[CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International)](https://creativecommons.org/licenses/by-nc/4.0/)**.
+
+- **Attribution**: keep the author credit `GitWhimPunch` and a link back to this project when you share, modify or redistribute it.
+- **NonCommercial**: you may not use it for commercial purposes, including paid mod packs, paywalled downloads, ad-supported mirrors or paid commissions.
+- **Full terms**: see [LICENSE](LICENSE) in the repository root, or `LICENSE.txt` inside the packaged folder.
+
+Copyright (c) 2026 GitWhimPunch
