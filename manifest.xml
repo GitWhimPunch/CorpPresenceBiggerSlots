@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>corp_presence_bigger_slots</ID>
+  <Name>公司增强：生产机器扩容</Name>
+  <Author>you</Author>
+  <ModVersion>1.2.0</ModVersion>
+  <Description>放大公司增强（CorpPresence）“拖金属锭扩容”升级带来的输入输出栏位，并可在模组配置里按机器调整每级新增行数；默认等于原版数值。Larger input/output slots for CorpPresence capacity upgrades, configurable per machine type; defaults match the original values.</Description>
+  <GameVersions>
+    <Version>1.0.0</Version>
+  </GameVersions>
+  <Prerequisites>
+    <Mod>CorpPresence</Mod>
+  </Prerequisites>
+  <Assemblies>
+    <Assembly>CorpPresenceBiggerSlots.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

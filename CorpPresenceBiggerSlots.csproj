@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CorpPresenceBiggerSlots</AssemblyName>
+    <RootNamespace>CorpPresenceBiggerSlots</RootNamespace>
+    <Nullable>disable</Nullable>
+    <!-- 默认按“工程放在 游戏目录\Modding\CorpPresenceBiggerSlots”解析；
+         也可用 dotnet build -p:GameManagedDir="D:\...\Probably Stolen_Data\Managed" 覆盖。 -->
+    <GameManagedDir Condition="'$(GameManagedDir)' == ''">..\..\Probably Stolen_Data\Managed</GameManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameManagedDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameManagedDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
